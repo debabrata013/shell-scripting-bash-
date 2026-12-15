@@ -1,0 +1,9 @@
+#!/bin/bash
+echo " Hello dosto "
+date
+<<hello-dosto 
+This is a multi-line comment
+...
+...
+...
+hello-dosto
