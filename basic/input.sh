@@ -8,3 +8,4 @@ a=10
 b=20
 let ans=$a*$b
 echo "Multiplication of $a and $b is $ans"
+echo "Addition is $(($a+$b))"
