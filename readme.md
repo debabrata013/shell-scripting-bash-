@@ -23,10 +23,22 @@ Multi-line comment
 your comment here
 ...
 comment
-
+### -
 ## How to define an array?
 myArray=( 1 2 Hello "Hey man")
 ARRAYS
 How to get values from an array?
 echo "${myArray[0]}"
 echo "${myArray[1]}"
+
+## HOW TO USE ARGUMENTS IN FUNCTIONS?
+addition() {
+local num1=$1
+local num2=$2
+let sum=$num1+$num2
+
+echo "Sum of $num1 and $num2 is $sum"
+
+}
+
+myfun 12 13
