@@ -201,3 +201,26 @@ find /var/log/nginx -type f -name "*.gz" -mtime +30 -delete
 # 5. Zip only .conf files found in current tree
 find . -type f -name "*.conf" | zip configs.zip -@
 ```
+## 9 Check previous Command success or failure
+```bash
+command 
+if[ $? -eq 0]
+then
+echo "success"
+else
+echo "failure"
+fi
+```
+## 10 command line arg
+
+./script.sh var1 var2 var3
+
+echo $1
+echo $2
+echo $3
+
+## 11 reading user input
+
+read -p "Enter your name: " name
+echo 
+

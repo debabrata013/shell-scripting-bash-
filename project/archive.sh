@@ -16,7 +16,7 @@ then
 mkdir $BASE/archive
 fi
 #Find the list of files larget than 20MB
-for i in 'find $BASE -maxdepth $DEPTH -type f -size +20MB`
+for i in 'find $BASE -maxdepth $DEPTH -type f -size +20M`
 do
 if [ $RUN -eq 0 ]
 then
